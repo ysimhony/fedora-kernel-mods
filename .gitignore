@@ -1,0 +1,38 @@
+# Object files
+*.o
+*.ko
+*.obj
+*.mod.c
+*.cmd
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Kernel build files
+/modules.builtin
+/Module.symvers
+/System.map
+/vmlinux
+/vmlinux.*
+
+# Output directories
+/arch/*/boot
+/include/config/
+/scripts/basic/
+/scripts/kconfig/
+/.tmp_versions
+
+# Tags
+/tags
+
+# Compressed files
+*.gz
+*.bz2
+*.xz
+*.zip
+
+# Logs
+*.log
+
