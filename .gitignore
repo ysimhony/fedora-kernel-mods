@@ -4,6 +4,9 @@
 *.obj
 *.mod.c
 *.cmd
+*.a
+*.order
+*.d
 
 # Temporary files
 *.tmp
