@@ -6158,8 +6158,8 @@ int follow_pte(struct vm_area_struct *vma, unsigned long address,
 	if (unlikely(address < vma->vm_start || address >= vma->vm_end))
 		goto out;
 
-	if (!(vma->vm_flags & (VM_IO | VM_PFNMAP)))
-		goto out;
+//	if (!(vma->vm_flags & (VM_IO | VM_PFNMAP)))
+//		goto out;
 
 	pgd = pgd_offset(mm, address);
 	if (pgd_none(*pgd) || unlikely(pgd_bad(*pgd)))
